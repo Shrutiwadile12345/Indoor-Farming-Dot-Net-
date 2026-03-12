@@ -1,0 +1,25 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Database=indoor_farming_db_dotnet;User=root;Password=cdac;"
+  },
+  "Jwt": {
+    "Key": "e0ede2b9884111b071241d5a8b842c8358b854c83dc839b881e31a10e5e5db75",
+    "Issuer": "IndoorFarmingApi",
+    "Audience": "IndoorFarmingFrontend"
+  },
+  "EmailSettings": {
+    "SmtpServer": "smtp.gmail.com",
+    "Port": 587,
+    "SenderName": "Indoor Farming Support",
+    "SenderEmail": "your-email@gmail.com",
+    "Username": "your-email@gmail.com",
+    "Password": "your-app-password"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
